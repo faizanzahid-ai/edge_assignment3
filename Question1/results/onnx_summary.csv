@@ -1,0 +1,2 @@
+model,accuracy_pct,n_test
+.\onnx\resnet18_fp32.onnx,8.59375,256

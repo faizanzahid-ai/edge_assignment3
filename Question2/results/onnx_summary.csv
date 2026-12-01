@@ -1,0 +1,5 @@
+model,accuracy_pct,size_mb,latency_bs1_mean_ms,cpu_threads,onnxruntime
+resnet18_fp32.onnx,8.59,44.69,20.073,1,1.31.0
+resnet18_onnx_int8.onnx,8.2,11.29,11.961,1,1.31.0
+resnet18_structured.onnx,9.38,22.71,14.775,1,1.31.0
+resnet18_unstructured.onnx,9.38,44.69,21.852,1,1.31.0

@@ -1,0 +1,6 @@
+model,accuracy_pct,agreement_with_fp32_pct,size_mb,size_gzip_mb,params_total,params_nonzero,weight_sparsity_pct,dense_macs_M,latency_bs1_mean_ms,latency_bs1_p50_ms,latency_bs1_p95_ms,throughput_bs128_img_per_s,cpu_threads,cpu,torch,n_test
+fp32,8.59,100.0,44.78,41.26,11173962.0,11173962.0,0.0,555.4,28.219,26.616,42.376,39.7,1,"AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",2.14.1+cpu,256
+ptq,9.38,90.62,11.42,11.27,,,,,19.634,19.53,32.845,74.3,1,"AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",2.14.1+cpu,256
+qat,12.5,0.0,11.42,10.97,,,,,12.578,11.792,16.444,81.7,1,"AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",2.14.1+cpu,256
+unstructured,9.38,12.11,44.78,12.36,11173962.0,2242481.0,80.0,555.4,26.496,25.216,36.845,37.9,1,"AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",2.14.1+cpu,256
+structured,9.38,12.5,22.79,20.99,5679306.0,5679306.0,0.0,281.7,21.573,19.566,34.481,54.6,1,"AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",2.14.1+cpu,256

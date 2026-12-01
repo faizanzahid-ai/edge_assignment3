@@ -1,0 +1,58 @@
+{
+  "baseline_acc": 8.59375,
+  "final_acc": 9.375,
+  "args": {
+    "sparsity": 0.8,
+    "rounds": 2,
+    "ft_epochs": 1,
+    "final_ft_epochs": 1,
+    "lr": 0.01,
+    "scope": "global",
+    "skip_first_last": false,
+    "data": "./data",
+    "ckpt_dir": "checkpoints",
+    "out_dir": "results",
+    "workers": 0,
+    "seed": 42,
+    "fake_data": true
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "target_sparsity": 0.7,
+      "achieved_sparsity": 0.7,
+      "acc_after_prune": 10.55,
+      "acc_after_finetune": 8.59
+    },
+    {
+      "round": 2,
+      "target_sparsity": 0.8,
+      "achieved_sparsity": 0.8,
+      "acc_after_prune": 12.5,
+      "acc_after_finetune": 9.38
+    }
+  ],
+  "per_layer_sparsity": {
+    "conv1": 0.0567,
+    "layer1.0.conv1": 0.3259,
+    "layer1.0.conv2": 0.3267,
+    "layer1.1.conv1": 0.3253,
+    "layer1.1.conv2": 0.3231,
+    "layer2.0.conv1": 0.3256,
+    "layer2.0.conv2": 0.4623,
+    "layer2.0.downsample.0": 0.1145,
+    "layer2.1.conv1": 0.463,
+    "layer2.1.conv2": 0.4634,
+    "layer3.0.conv1": 0.4638,
+    "layer3.0.conv2": 0.6545,
+    "layer3.0.downsample.0": 0.1546,
+    "layer3.1.conv1": 0.6549,
+    "layer3.1.conv2": 0.654,
+    "layer4.0.conv1": 0.6549,
+    "layer4.0.conv2": 0.9254,
+    "layer4.0.downsample.0": 0.2184,
+    "layer4.1.conv1": 0.9255,
+    "layer4.1.conv2": 0.9257,
+    "fc": 0.3361
+  }
+}

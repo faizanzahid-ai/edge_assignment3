@@ -1,0 +1,61 @@
+{
+  "baseline_acc": 8.59375,
+  "final_acc": 9.375,
+  "baseline_params": 11173962,
+  "final_params": 5679306,
+  "baseline_macs": 555422720,
+  "final_macs": 281744384,
+  "args": {
+    "ratio": 0.5,
+    "rounds": 2,
+    "ft_epochs": 1,
+    "final_ft_epochs": 1,
+    "lr": 0.01,
+    "criterion": "l1",
+    "min_channels": 8,
+    "data": "./data",
+    "ckpt_dir": "checkpoints",
+    "out_dir": "results",
+    "workers": 0,
+    "seed": 42,
+    "fake_data": true
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "mids": [
+        48,
+        48,
+        96,
+        96,
+        192,
+        192,
+        384,
+        384
+      ],
+      "params": 8426634,
+      "macs": 418583552,
+      "equivalence_max_diff": 1.1920928955078125e-07,
+      "acc_after_prune": 7.81,
+      "acc_after_finetune": 12.5
+    },
+    {
+      "round": 2,
+      "mids": [
+        32,
+        32,
+        64,
+        64,
+        128,
+        128,
+        256,
+        256
+      ],
+      "params": 5679306,
+      "macs": 281744384,
+      "equivalence_max_diff": 2.384185791015625e-07,
+      "acc_after_prune": 12.5,
+      "acc_after_finetune": 9.38
+    }
+  ]
+}
